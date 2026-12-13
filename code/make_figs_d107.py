@@ -18,14 +18,14 @@ FIG123 = ('figG2_k3_mle_ratio', 'figG3_mle_ratio_vs_minw', 'figG4_k3_anchor_vs_m
 
 
 def save_figure(fig, name):
-    """The JMVA refresh writes only its three figures when requested."""
+    """With --fig123-only, write only Figures 1-3 (figG2, figG3, figG4)."""
     if ONLY_FIG123 and name not in FIG123:
         return
     for suffix in ('pdf', 'png'):
         fig.savefig(os.path.join(FIG, name + '.' + suffix), bbox_inches='tight')
 OK = dict(blue='#0072B2', orange='#D55E00', green='#009E73', pink='#CC79A7', sky='#56B4E9', yellow='#E69F00', black='#000000', grey='#7f7f7f')
 def style(S):
-    """09-20: scale fonts/lines by the print reduction factor S (figure width / EJS text width 5.66 in)"""
+    """09-20: scale fonts/lines by the print reduction factor S (figure width / text width 5.66 in)"""
     plt.rcParams.update({'font.family': 'serif', 'font.serif': ['Times New Roman', 'DejaVu Serif'], 'font.size': 9 * S, 'axes.labelsize': 9 * S,
                          'axes.titlesize': 9 * S, 'legend.fontsize': 7 * S, 'xtick.labelsize': 8 * S, 'ytick.labelsize': 8 * S, 'lines.linewidth': 1.0 * S,
                          'lines.markersize': 3.5 * S, 'axes.linewidth': 0.7 * S, 'figure.dpi': 120, 'savefig.dpi': 300, 'pdf.fonttype': 42})

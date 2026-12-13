@@ -22,7 +22,7 @@ Z = tangent_basis(K)
 OKABE = dict(blue="#0072B2", orange="#D55E00", green="#009E73", pink="#CC79A7", sky="#56B4E9", yellow="#E69F00", black="#000000")
 
 def style(S):
-    """scale fonts/lines by the print reduction factor S so that the printed sizes are ~9/7 pt (EJS text width 5.66 in)"""
+    """scale fonts/lines by the print reduction factor S so that the printed sizes are ~9/7 pt (text width 5.66 in)"""
     plt.rcParams.update({'font.family': 'serif', 'font.serif': ['Times New Roman', 'DejaVu Serif'], 'font.size': 9 * S,
                          'axes.titlesize': 9 * S, 'axes.labelsize': 9 * S, 'xtick.labelsize': 8 * S, 'ytick.labelsize': 8 * S,
                          'legend.fontsize': 7 * S, 'lines.linewidth': 1.0 * S, 'lines.markersize': 3.5 * S, 'axes.linewidth': 0.7 * S,
