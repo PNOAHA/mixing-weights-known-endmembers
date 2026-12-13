@@ -4,12 +4,11 @@
 
 Code, seeded numerical outputs and figures of
 
-> Pan, L. (2026). *Finite-sample risk of maximum likelihood for mixing weights with known components.* Manuscript in preparation for submission to the *Journal of Multivariate Analysis*.
+> Pan, L. (2026). *Finite-sample risk of maximum likelihood for mixing weights with known components.* Manuscript submitted for publication.
 
 Release **v1.1.0** (2026-10-18) contains everything behind the numerical section (Section 5, Figures 1–3) of the
 current manuscript (Zenodo: https://doi.org/10.5281/zenodo.23445499). Release v1.0.0 (2026-09-20, https://doi.org/10.5281/zenodo.22852169) is the archive of an
-earlier, longer manuscript (*Estimating the mixing weights of known endmembers: sharp maximum-likelihood risk, exact
-separation moduli, and the limits of anchor-based pairing*); its files are kept unchanged below as "legacy".
+earlier, longer version of the manuscript, which had a different title; its files are kept unchanged below as "legacy".
 Paths are given relative to `code/`.
 
 ## Current manuscript (v1.1.0)
